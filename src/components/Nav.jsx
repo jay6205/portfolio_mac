@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./nav.scss";
 import DateTime from "./DateTime.jsx";
+import { shortcut } from "../utils/detectOS.js";
 
 const Nav = ({
   spotlightOpen,
@@ -76,11 +77,11 @@ const Nav = ({
         <div className="nav-dropdown file-dropdown">
           <div className="nav-dropdown-item" onClick={handleFileNew}>
             <span>New Window</span>
-            <span className="shortcut">⌘N</span>
+            <span className="shortcut">{shortcut("n")}</span>
           </div>
           <div className="nav-dropdown-item" onClick={() => setSpotlightOpen(true)}>
             <span>Open...</span>
-            <span className="shortcut">⌘O</span>
+            <span className="shortcut">{shortcut("o")}</span>
           </div>
           <div className="nav-dropdown-divider" />
           <div
@@ -88,7 +89,7 @@ const Nav = ({
             onClick={handleFileClose}
           >
             <span>Close Window</span>
-            <span className="shortcut">⌘W</span>
+            <span className="shortcut">{shortcut("w")}</span>
           </div>
         </div>
       )}
@@ -109,7 +110,7 @@ const Nav = ({
             }}
           >
             <span>Minimize</span>
-            <span className="shortcut">⌘M</span>
+            <span className="shortcut">{shortcut("m")}</span>
           </div>
         </div>
       )}
@@ -117,11 +118,11 @@ const Nav = ({
         <div className="nav-dropdown terminal-dropdown">
           <div className="nav-dropdown-item" onClick={() => { openWindow("cli"); setActiveMenu(null); }}>
             <span>New Window</span>
-            <span className="shortcut">⌘N</span>
+            <span className="shortcut">{shortcut("n")}</span>
           </div>
           <div className="nav-dropdown-item" onClick={() => { openWindow("cli"); setActiveMenu(null); }}>
             <span>New Tab</span>
-            <span className="shortcut">⌘T</span>
+            <span className="shortcut">{shortcut("t")}</span>
           </div>
         </div>
       )}
@@ -130,7 +131,7 @@ const Nav = ({
         <div
           className="nav-item nav-spotlight-trigger"
           onClick={() => setSpotlightOpen(true)}
-          title="Spotlight (⌘K)"
+          title={`Spotlight (${shortcut("k")})`}
         >
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <circle cx="11" cy="11" r="8" />

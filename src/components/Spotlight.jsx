@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./spotlight.scss";
+import { shortcut } from "../utils/detectOS.js";
 
 const APPS = [
   { key: "github", label: "GitHub Projects", icon: "/doc-icons/github.svg" },
@@ -88,7 +89,7 @@ const Spotlight = ({ setSpotlightOpen, openWindow, setActiveWindow }) => {
             onChange={(e) => setQuery(e.target.value)}
             className="spotlight-input"
           />
-          <span className="spotlight-shortcut">⌘K</span>
+          <span className="spotlight-shortcut">{shortcut("k")}</span>
         </div>
         <div className="spotlight-results">
           <div className="spotlight-section-title">Applications</div>
@@ -109,7 +110,7 @@ const Spotlight = ({ setSpotlightOpen, openWindow, setActiveWindow }) => {
           )}
         </div>
         <div className="spotlight-footer">
-          <span>Press ⌘K (Mac) or Ctrl+K (Windows) to open</span>
+          <span>Press {shortcut("k")} to open</span>
         </div>
       </div>
     </div>

@@ -1,0 +1,183 @@
+/**
+ * @file: profile.config.ts
+ * @author: dhananjay
+ * @summary: Computer Engineering student focused on full-stack systems,
+ *           real-time applications, and applied ML.
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "React.js",        // 100%
+    "Next.js",          // 70% 
+    "TailwindCSS",    // 90%
+    "GSAP", 
+    "HTML5 / CSS3",
+    "JavaScript",
+  ],
+  backend: [
+    "Node.js",       // 90%
+    "Express.js",    // 90%
+    "MongoDB",      // 85%
+    "Flask",        // 75%
+    "REST APIs",
+  ],
+  realtime_and_cloud: [
+    "Socket.io", 
+    "JWT Authentication",
+    "Cloudinary",
+    "Stripe",
+  ],
+  tools: [
+    "Git & GitHub",
+    "Postman",
+    "Linux",
+    "VS Code",
+  ]
+};
+
+// --------------------------------------------------
+// 2. PROJECT EXPERIENCE (Hands-On)
+// --------------------------------------------------
+
+class ProjectExperience {
+
+  /**
+   * @project Attendify
+   * @stack MERN + Google Gemini API
+   */
+  public Attendify(): Impact {
+    const role = "Full-Stack Developer";
+
+    const features = [
+      "Automated attendance tracking",
+      "Timetable extraction using OCR",
+      "Safe / Risk attendance analytics dashboard",
+    ];
+
+    const learnings = [
+      "AI API integration in production",
+      "Designing role-based systems",
+      "Building analytics-driven UIs",
+    ];
+
+    return { role, features, learnings };
+  }
+
+  /**
+   * @project GREENCART
+   * @stack MERN + Stripe
+   */
+  public GreenCart(): Impact {
+    const role = "Full-Stack Developer";
+
+    const features = [
+      "Organic grocery marketplace",
+      "Real-time cart updates",
+      "Stripe & COD checkout",
+      "Seller dashboard",
+    ];
+
+    return { role, features };
+  }
+
+  /**
+   * @project QuickChat
+   * @stack MERN + Socket.io
+   */
+  public QuickChat(): Impact {
+    const focus = "Real-Time Communication";
+
+    const implemented = [
+      "JWT-based authentication",
+      "Presence detection",
+      "Media sharing with Cloudinary",
+    ];
+
+    return { focus, implemented };
+  }
+
+  /**
+   * @project Diabetes Risk Prediction
+   * @stack React + Flask + XGBoost
+   */
+  public DiabetesRiskPredictor(): void {
+    // Built ML-powered risk prediction system
+    // Integrated trained model with Flask REST API
+    // Focus: Practical ML deployment over theory
+  }
+
+  /**
+   * @project Creative Frontend Experiments
+   */
+  public CreativeFrontend(): void {
+    // GTA VI cinematic landing page (React + GSAP)
+    // Thirtysixstudio-style interactive canvas website
+    // Focus on motion, scroll-based storytelling, UX polish
+  }
+}
+
+// --------------------------------------------------
+// 3. COMPETITIVE ACHIEVEMENTS
+// --------------------------------------------------
+
+interface CompetitiveAchievement {
+  rank: number;
+  event: string;
+  project: string;
+  mode?: "Online" | "Offline";
+}
+
+const trophyCabinet: CompetitiveAchievement[] = [
+  {
+    rank: 2,
+    event: "CodeVerse 2025",
+    project: "AI Debugging & ML Challenge",
+    mode: "Offline",
+  }
+];
+
+
+// --------------------------------------------------
+// 4. ACADEMIC PROFILE
+// --------------------------------------------------
+
+const education = {
+  degree: "B.Tech Computer Engineering",
+  year: "Third Year",
+  CGPA: 8.8
+  focusAreas: [
+    "Full-Stack Development",
+    "Applied Machine Learning",
+    "System Design Fundamentals",
+  ]
+};
+
+// --------------------------------------------------
+// 5. CURRENT STATUS
+// --------------------------------------------------
+
+const availability = {
+  internships: true,
+  roles: ["Full-Stack Intern", "Frontend Intern", "ML Intern"],
+  mindset: "Learning > Shipping > Iterating"
+};
+
+export default new ProjectExperience();
+
+
+/*
+--------------------------------------------------
+ TERMINAL OUTPUT
+--------------------------------------------------
+
+$ jay --whoami
+> Role: Computer Engineering Student
+> Focus: Full-Stack + Applied ML
+> Projects: Deployed & Ongoing
+> Status: Actively Building
+> Mode: No shortcuts.
+*/

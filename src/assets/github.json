@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1768590238594-625fe0d913aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+    "title": "Attendify – AI-Powered Smart Attendance Manager",
+    "description": "A MERN-based smart attendance system that automates attendance tracking, extracts timetable data using Google Gemini OCR, and visualizes Safe/Risk attendance status with analytics dashboards.",
+    "tags": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "Google Gemini API",
+      "OCR",
+      "Analytics"
+    ],
+    "repoLink": "https://github.com/jay6205/Attendify",
+    "demoLink": null
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1768590238594-625fe0d913aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+    "title": "GREENCART – Organic Grocery E-Commerce Platform",
+    "description": "A full-stack MERN e-commerce platform featuring product listings, real-time cart updates, secure authentication, seller dashboards, and Stripe/COD checkout integration.",
+    "tags": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "Stripe",
+      "Cloudinary",
+      "E-Commerce"
+    ],
+    "repoLink": "https://github.com/jay6205/GreenCart",
+    "demoLink": null
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1768590238594-625fe0d913aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+    "title": "QuickChat – Real-Time Messaging Application",
+    "description": "A real-time chat application built with MERN and Socket.io featuring JWT-based authentication, presence detection, and seamless media sharing using Cloudinary.",
+    "tags": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "Socket.io",
+      "JWT",
+      "Cloudinary"
+    ],
+    "repoLink": "https://github.com/jay6205/QuickChat",
+    "demoLink": null
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1768590238594-625fe0d913aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+    "title": "Diabetes Risk Prediction Web App",
+    "description": "A full-stack web application that predicts diabetes risk using an XGBoost machine learning model, with a React frontend and Flask-based REST API backend.",
+    "tags": [
+      "React",
+      "Flask",
+      "Python",
+      "XGBoost",
+      "Machine Learning",
+      "Healthcare"
+    ],
+    "repoLink": "https://github.com/jay6205/Diabetes-Risk-Prediction",
+    "demoLink": null
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1768590238594-625fe0d913aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8",
+    "title": "GTA VI – Cinematic Landing Page",
+    "description": "A fan-made, cinematic landing page inspired by GTA VI, built using React and GSAP with SVG masking, layered parallax effects, and smooth animations.",
+    "tags": ["React", "GSAP", "SVG", "Parallax", "Frontend Animation"],
+    "repoLink": "https://github.com/jay6205/GTA-VI-Showcase",
+    "demoLink": null
+  }
+]
